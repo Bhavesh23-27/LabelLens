@@ -20,31 +20,32 @@ export type Database = {
           ai_explanation: string | null
           confidence: number | null
           created_at: string
-          flags: Json
+          flags: NonNullable<Json>
           id: string
           ingredient_count: number | null
           insight_score: number | null
           is_demo: boolean
           nova_class: number | null
           nutrition: Json | null
-          report: Json
+          report: NonNullable<Json>
           scan_id: string
           user_id: string
           verdict: string | null
         }
+        ComputedFields: never
         Insert: {
           additive_count?: number | null
           ai_explanation?: string | null
           confidence?: number | null
           created_at?: string
-          flags?: Json
+          flags?: NonNullable<Json>
           id?: string
           ingredient_count?: number | null
           insight_score?: number | null
           is_demo?: boolean
           nova_class?: number | null
           nutrition?: Json | null
-          report?: Json
+          report?: NonNullable<Json>
           scan_id: string
           user_id: string
           verdict?: string | null
@@ -54,14 +55,14 @@ export type Database = {
           ai_explanation?: string | null
           confidence?: number | null
           created_at?: string
-          flags?: Json
+          flags?: NonNullable<Json>
           id?: string
           ingredient_count?: number | null
           insight_score?: number | null
           is_demo?: boolean
           nova_class?: number | null
           nutrition?: Json | null
-          report?: Json
+          report?: NonNullable<Json>
           scan_id?: string
           user_id?: string
           verdict?: string | null
@@ -90,6 +91,7 @@ export type Database = {
           source_version: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -136,6 +138,7 @@ export type Database = {
           unit: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           condition?: string | null
           created_at?: string
@@ -211,6 +214,7 @@ export type Database = {
           unit: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           applicable_food_category?: string | null
           category?: string | null
@@ -275,6 +279,7 @@ export type Database = {
           id: string
           ingredient_id: string
         }
+        ComputedFields: never
         Insert: {
           alias: string
           alias_type?: string
@@ -328,6 +333,7 @@ export type Database = {
           vegetarian_status: string
           why_used: string | null
         }
+        ComputedFields: never
         Insert: {
           allergen_flag?: boolean
           allergen_group?: string | null
@@ -409,6 +415,7 @@ export type Database = {
           product_name: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           barcode?: string | null
           brand?: string | null
@@ -446,6 +453,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name?: string | null
@@ -470,6 +478,7 @@ export type Database = {
           reviewed_by: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           first_seen_at?: string
           id?: string
@@ -497,6 +506,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
